@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cat Pomodoro Timer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1 class="app-title">Cat Pomodoro</h1>
+        <div class="mode-toggle" role="tablist" aria-label="Timer mode">
+          <button
+            type="button"
+            class="mode-btn active"
+            data-mode="pomodoro"
+            role="tab"
+            aria-selected="true"
+          >
+            Pomodoro
+          </button>
+          <button
+            type="button"
+            class="mode-btn"
+            data-mode="custom"
+            role="tab"
+            aria-selected="false"
+          >
+            Custom
+          </button>
+        </div>
+      </header>
+
+      <main class="main-stage">
+        <div class="pickers custom-only" id="pickers" hidden>
+          <div class="picker-group">
+            <label for="hours-select">Hours</label>
+            <select id="hours-select" aria-label="Hours"></select>
+          </div>
+          <div class="picker-group">
+            <label for="minutes-select">Minutes</label>
+            <select id="minutes-select" aria-label="Minutes"></select>
+          </div>
+        </div>
+
+        <p class="validation-hint custom-only" id="validation-hint" hidden>
+          Choose between 5 minutes and 24 hours.
+        </p>
+
+        <div class="pomodoro-info pomodoro-only" id="pomodoro-info">
+          <div class="preset-pills">
+            <span class="pill">25 min focus</span>
+            <span class="pill">5 min break</span>
+            <span class="pill">15 min long break</span>
+          </div>
+          <p class="session-badge" id="session-badge">Session 1 of 4 · Focus</p>
+        </div>
+
+        <div class="clock-wrapper">
+          <div class="clock-container">
+            <svg class="clock-svg" viewBox="0 0 360 360" aria-hidden="true">
+              <circle class="clock-track" cx="180" cy="180" r="160" />
+              <circle class="clock-progress" cx="180" cy="180" r="160" id="progress-ring" />
+            </svg>
+            <div class="clock-face">
+              <time class="clock-digits" id="clock-digits">00:25:00</time>
+              <span class="clock-label" id="clock-label">Focus</span>
+            </div>
+          </div>
+
+          <div class="cat-snooze snoozing-idle" id="cat-snooze" aria-hidden="true">
+            <div class="zzz-bubbles">
+              <span class="zzz zzz-1">z</span>
+              <span class="zzz zzz-2">Z</span>
+              <span class="zzz zzz-3">z</span>
+            </div>
+            <img
+              class="sleeping-cat"
+              src="/sleeping-cat.svg"
+              alt=""
+              width="140"
+              height="100"
+            />
+          </div>
+        </div>
+      </main>
+
+      <div class="controls">
+        <button type="button" class="btn btn-primary" id="btn-start">Start</button>
+        <button type="button" class="btn btn-secondary" id="btn-pause" disabled>Pause</button>
+        <button type="button" class="btn btn-secondary" id="btn-reset">Reset</button>
+      </div>
+
+      <div class="pomodoro-actions pomodoro-only" id="pomodoro-actions">
+        <button type="button" class="btn btn-ghost" id="btn-skip">Skip</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" fill="none">
+  <!-- Tail -->
+  <path d="M18 62 Q8 48 12 32 Q16 22 28 28" stroke="#8B9199" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Body -->
+  <ellipse cx="72" cy="68" rx="42" ry="26" fill="#A8ADB5"/>
+  <!-- Stripes on body -->
+  <path d="M45 58 Q72 52 99 58" stroke="#7A8088" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M50 68 Q72 64 94 68" stroke="#7A8088" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <path d="M55 76 Q72 73 89 76" stroke="#7A8088" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/>
+  <!-- Head -->
+  <circle cx="108" cy="52" r="22" fill="#A8ADB5"/>
+  <!-- Ears -->
+  <path d="M92 38 L88 22 L98 34 Z" fill="#A8ADB5"/>
+  <path d="M124 38 L128 22 L118 34 Z" fill="#A8ADB5"/>
+  <path d="M93 36 L90 26 L96 34 Z" fill="#F0C4C4"/>
+  <path d="M123 36 L126 26 L120 34 Z" fill="#F0C4C4"/>
+  <!-- Closed eyes -->
+  <path d="M98 50 Q102 54 106 50" stroke="#5A6068" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M110 50 Q114 54 118 50" stroke="#5A6068" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <!-- Nose -->
+  <ellipse cx="108" cy="56" rx="3" ry="2" fill="#E8A0A8"/>
+  <!-- Whiskers -->
+  <line x1="88" y1="54" x2="72" y2="52" stroke="#C9CDD3" stroke-width="1"/>
+  <line x1="88" y1="58" x2="72" y2="60" stroke="#C9CDD3" stroke-width="1"/>
+  <line x1="128" y1="54" x2="136" y2="52" stroke="#C9CDD3" stroke-width="1"/>
+  <line x1="128" y1="58" x2="136" y2="60" stroke="#C9CDD3" stroke-width="1"/>
+  <!-- Paws tucked -->
+  <ellipse cx="52" cy="82" rx="10" ry="6" fill="#9CA1A9"/>
+  <ellipse cx="78" cy="84" rx="8" ry="5" fill="#9CA1A9"/>
+  <!-- Head stripe -->
+  <path d="M100 42 Q108 38 116 42" stroke="#7A8088" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <!-- Zzz hint on SVG (static base, CSS animates overlay) -->
+</svg>
